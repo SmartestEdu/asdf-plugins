@@ -16,6 +16,7 @@ declare -A TOOLS=(
   ["yq"]="--version"
   ["kubectl"]="version --client"
   ["kubectl-slice"]="--version"
+  ["argocd"]="version --client"
   ["kustomize"]="version"
   ["kops"]="version"
   ["kubeseal"]="--version"

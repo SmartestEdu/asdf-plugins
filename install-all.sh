@@ -18,6 +18,7 @@ TOOLS=(
   "yq"
   "kubectl"
   "kubectl-slice"
+  "argocd"
   "kustomize"
   "kops"
   "kubeseal"

@@ -17,6 +17,7 @@ This repository provides an asdf plugin that can install and manage multiple too
 **Kubernetes:**
 - `kubectl` - Kubernetes command-line tool
 - `kubectl-slice` - Split Kubernetes multi-YAML manifests into individual files
+- `argocd` - Argo CD command-line tool for managing Kubernetes applications
 - `kustomize` - Kubernetes native configuration management
 - `kops` - Kubernetes Operations
 - `kubeseal` - Sealed Secrets client-side utility
@@ -114,6 +115,7 @@ asdf plugin add jq https://github.com/SmartestEdu/asdf-plugins.git
 asdf plugin add yq https://github.com/SmartestEdu/asdf-plugins.git
 asdf plugin add kubectl https://github.com/SmartestEdu/asdf-plugins.git
 asdf plugin add kubectl-slice https://github.com/SmartestEdu/asdf-plugins.git
+asdf plugin add argocd https://github.com/SmartestEdu/asdf-plugins.git
 asdf plugin add github-cli https://github.com/SmartestEdu/asdf-plugins.git
 asdf plugin add awscli https://github.com/SmartestEdu/asdf-plugins.git
 asdf plugin add kustomize https://github.com/SmartestEdu/asdf-plugins.git
